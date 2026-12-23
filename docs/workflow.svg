@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 148" width="1000" height="148" role="img" aria-label="Prompt to Routing rules to Ollama model">
+<rect width="1000" height="148" rx="18" fill="#101c30"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<g transform="translate(20 20)">
+<rect width="292" height="108" rx="12" fill="#1c2b43"/>
+<rect width="7" height="108" rx="3" fill="#0284c7"/>
+<text x="26" y="36" fill="#abc6e9" font-size="16" letter-spacing="3">01  /  INPUT</text>
+<text x="26" y="78" fill="#ffffff" font-size="25" font-weight="bold">Prompt</text>
+<path d="M305 54h16m-7-7 7 7-7 7" stroke="#a5d2ff" stroke-width="3" fill="none"/></g>
+<g transform="translate(354 20)">
+<rect width="292" height="108" rx="12" fill="#1c2b43"/>
+<rect width="7" height="108" rx="3" fill="#0284c7"/>
+<text x="26" y="36" fill="#abc6e9" font-size="16" letter-spacing="3">02  /  PROCESS</text>
+<text x="26" y="78" fill="#ffffff" font-size="25" font-weight="bold">Routing rules</text>
+<path d="M305 54h16m-7-7 7 7-7 7" stroke="#a5d2ff" stroke-width="3" fill="none"/></g>
+<g transform="translate(688 20)">
+<rect width="292" height="108" rx="12" fill="#1c2b43"/>
+<rect width="7" height="108" rx="3" fill="#0284c7"/>
+<text x="26" y="36" fill="#abc6e9" font-size="16" letter-spacing="3">03  /  OUTPUT</text>
+<text x="26" y="78" fill="#ffffff" font-size="25" font-weight="bold">Ollama model</text>
+</g>
+</g></svg>
